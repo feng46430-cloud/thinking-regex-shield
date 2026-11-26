@@ -1,0 +1,11 @@
+{
+    "display_name": "🛡️ 思维链正则隔离盾 (Thinking Regex Shield)",
+    "loading_order": 5,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "",
+    "author": "feng46430-cloud",
+    "version": "1.0.0",
+    "auto_update": true
+}
