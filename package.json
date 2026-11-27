@@ -1,0 +1,10 @@
+{
+  "name": "thinking-regex-shield",
+  "version": "1.0.1",
+  "description": "SillyTavern MessageFormatter dual-hook shield isolating <thinking>/<think> inner content from global, preset, and character regexes",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/thinking-regex-shield.test.mjs"
+  },
+  "license": "MIT"
+}
